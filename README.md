@@ -1,6 +1,6 @@
 # GPS, GIS, and Remote Sensing Assignment
 
-Illustrated, nine-page master's assignment covering GPS applications and segments, GIS components and applications, and remote sensing integrated with GIS.
+Illustrated, ten-page master's assignment presenting an integrated and critical discussion of GPS, GIS, and remote sensing. It uses 11-point Times New Roman, 1.5 line spacing, APA-style references, and original figures.
 
 ## Download
 
